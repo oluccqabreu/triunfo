@@ -1,0 +1,10 @@
+{
+  "current_user": "Administrador",
+  "refresh_seconds": 10,
+  "current_role": "Administrador",
+  "current_company": "",
+  "supabase_url": "",
+  "supabase_key": "",
+  "cloud_email": "",
+  "supabase_enabled": false
+}

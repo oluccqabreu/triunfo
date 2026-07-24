@@ -1,0 +1,30 @@
+IMPORTAÇÃO DE ATENDIMENTOS ANTIGOS DO EXCEL
+
+1. Abra o aplicativo.
+2. Vá em ATENDIMENTOS.
+3. Clique em "Importar Excel".
+4. Clique em "Abrir pasta Aguardando".
+5. Coloque os arquivos .xlsx ou .xlsm antigos nessa pasta.
+6. Volte ao aplicativo e clique em "Atualizar lista".
+7. Confira os registros e clique em "Importar arquivos".
+
+O aplicativo cria automaticamente:
+%APPDATA%\FunerariaMachado\Importar Excel\Aguardando
+%APPDATA%\FunerariaMachado\Importar Excel\Importados
+%APPDATA%\FunerariaMachado\Importar Excel\Com Erro
+
+DUPLICADOS
+O aplicativo compara Nome do Falecido + Data do Óbito. Registros já existentes não são cadastrados novamente.
+
+DADOS LIDOS DO MODELO ANTIGO
+- Nome, nascimento, idade, CPF e endereço do falecido
+- Data, hora e local do óbito
+- Responsável, CPF, RG, telefone e endereço
+- Local/horário do velório
+- Local do sepultamento
+- Urna, ornamentação, coroa e funcionários
+- Valor total
+- Observações e informações extras
+- Pagamentos quando houver uma linha reconhecível com data + valor
+
+O nome do arquivo não é usado como nome do falecido: os dados internos da planilha têm prioridade.

@@ -1,0 +1,41 @@
+SUPABASE — PRÓXIMA ETAPA
+
+Esta versão NÃO utiliza o projeto Supabase antigo.
+
+O aplicativo está em modo local para validar primeiro:
+- login por perfil;
+- escolha entre Funerária Machado e Caminhos de Luz;
+- bancos separados;
+- atendimentos humanos;
+- Crematório Pet;
+- pagamentos PET;
+- identidade visual da Caminhos de Luz.
+
+Quando o novo Supabase for criado, a integração deverá considerar no mínimo:
+
+Tabelas compartilhadas / autenticação:
+- users (ou tabela equivalente para perfis)
+
+Dados da Funerária Machado:
+- attendances
+- payments
+- audit_log
+- excel_imports
+
+Dados da Caminhos de Luz:
+- attendances
+- payments
+- audit_log
+- excel_imports
+
+Crematório Pet:
+- pet_attendances
+- pet_payments
+
+IMPORTANTE:
+Os dados das duas empresas não devem ser misturados.
+Na etapa online, podemos optar por:
+1) dois projetos Supabase separados; ou
+2) um único projeto com company_id obrigatório e políticas RLS por empresa.
+
+A decisão será tomada na etapa final.
